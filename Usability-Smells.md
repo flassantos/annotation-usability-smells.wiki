@@ -50,6 +50,12 @@ Action-level smells occur when usability issues arise from specific user actions
 - **Misleading Action**  
   Occurs when a user clicks on an element that switches pages but quickly returns to the previous page, indicating that the element may be misleading or causing confusion.
 
+
+
+---
+**Reference:** 
+F. de Souza Santos, M. Vinícius Treviso, S. P. Gama, and R. P. de Mattos Fortes, “A framework to semi-automated usability evaluations processing considering users’ emotional aspects,” in International Conference on Human-Computer Interaction, Springer. Cham: Springer International Publishing, 2022, pp. 419–438.
+
 ---
 
 For an overview of how to annotate usability smells in the tool, refer to the [Home](./Home) page.
