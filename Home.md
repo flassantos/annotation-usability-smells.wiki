@@ -8,11 +8,11 @@ The **Usability Smell Annotation Tool** is designed to facilitate the usability 
 - Export functionality for usability reports.
 - Support for multiple annotation sessions.
 
-## Screenshot
+### Screenshot
 ![Tool Screenshot](https://github.com/flassantos/annotation-usability-smells/blob/main/docs/img/annotation_tool.png)
 
 
-## How to Use
+### How to Use
 1. Load the interface to be analyzed.
    - Identify the **video ID** of the screen recording you want to analyze.
    - Append the video ID to the tool's URL using the `videoId` parameter.  
